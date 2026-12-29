@@ -22,8 +22,8 @@ Dedicated static home for the six-part relay novel
 
 Episode data is plain HTML — three lists (one per language) inside `<section class="episodes">`.
 
-- Episode 1 (live): `class="ep is-live"`, link to note.com (JA) / POSTYPE (KO).
-- Episode 2 「チョンフン / 정훈 / Jeonghun」 is live in Japanese on note.com (`class="ep is-live"`). The KO and EN lists also mark it live with `note.com 일본어판 공개 중` / `Live on note.com (Japanese)` — Korean and English Episode 2 are **not** published yet (POSTYPE / Wattpad stay at Episode 1).
+- Episode 1 (live): `class="ep is-live"`, link to note.com (JA) / POSTYPE (KO) / Wattpad (EN).
+- Episode 2 「チョンフン / 정훈 / Jeonghun」 is live in Japanese on note.com (`class="ep is-live"`). The KO and EN lists also mark it live with `note.com 일본어판 공개 중` / `Live on note.com (Japanese)` — Korean and English Episode 2 are **not** published yet.
 - When a new episode goes live: wrap the row in `is-live`, turn the status into a link to the published episode, and update the hero CTA note.
 - Episodes 3–6 are deliberately **non-spoiler**: season + number only. Episode 6 reads `最終話 — タイトルは公開日に発表` / `최종화 — 제목은 공개 당일 발표` / `Final episode — title announced on publication day`. Do not reveal the Episode 6 title or protagonist before publication day.
 - If the copy changes, the woff2 fonts only contain glyphs currently on the page. Re-run the subsetting step (see `verification/relay-hub-20261230/` notes) or add `Noto Serif JP` / `Noto Serif KR` to the font stack as fallback.
@@ -32,7 +32,7 @@ Episode data is plain HTML — three lists (one per language) inside `<section c
 
 - Episode 1 — JA: https://note.com/levenspiel/n/n64c445b7221f
 - Episode 1 — KO: https://www.postype.com/@not-good-at-dancing/post/24054000
-- Episode 1 — EN: Wattpad (coming soon, no link yet)
+- Episode 1 — EN: https://www.wattpad.com/1682045261-hello-i-took-the-long-way-back-episode-1-minjae (Wattpad, live 2026-12-30; story page https://www.wattpad.com/story/422077087)
 - Episode 2 — JA (note.com): https://note.com/levenspiel/n/n1dbee54859ff (KO / EN Episode 2 not published yet)
 - 《K-POP INC. 2027》: https://www.amazon.com/dp/B0FR4BPQ6M (Kindle)
 - K-POP INC. DAILY: https://kpop-inc-daily.vercel.app/

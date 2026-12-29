@@ -10,7 +10,7 @@
     },
     en: {
       title: "Hello, I Took the Long Way Back — A Six-Part Relay Novel | Levenspiel ESP",
-      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Episode 1 now serializing; Episode 2 is live in Japanese."
+      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Episode 1 is live in English on Wattpad; Episode 2 is live in Japanese on note.com."
     }
   };
 
