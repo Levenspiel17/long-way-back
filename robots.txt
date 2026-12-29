@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://long-way-back.vercel.app/sitemap.xml
