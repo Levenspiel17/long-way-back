@@ -6,11 +6,11 @@
     },
     ko: {
       title: "안녕하세요, 돌아오느라 오래 걸렸습니다 — 연작소설 · 전 6화 | Levenspiel ESP",
-      desc: "9년 다닌 회사를 그만둔 서른셋 민재가 낡은 상가 3층 302호에 카메라를 세운다. 그 곁을 스친 사람들이 차례로 자기 이야기를 꺼내는 6부작 릴레이 단편. 1화 「민재」 연재 중, 2화 「정훈」은 note.com 일본어판 공개 중."
+      desc: "9년 다닌 회사를 그만둔 서른셋 민재가 낡은 상가 3층 302호에 카메라를 세운다. 그 곁을 스친 사람들이 차례로 자기 이야기를 꺼내는 6부작 릴레이 단편. 1화 「민재」・2화 「정훈」 포스타입 연재 중."
     },
     en: {
       title: "Hello, I Took the Long Way Back — A Six-Part Relay Novel | Levenspiel ESP",
-      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Episode 1 is live in English on Wattpad; Episode 2 is live in Japanese on note.com."
+      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Episodes 1 and 2 are live in English on Wattpad."
     }
   };
 
