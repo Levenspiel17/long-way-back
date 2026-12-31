@@ -18,14 +18,16 @@ Dedicated static home for the six-part relay novel
 | `assets/og.png` | 1200×630 OG card in the same style. |
 | `favicon.svg`, `robots.txt`, `sitemap.xml`, `404.html` | Static plumbing. |
 
-## Editing the copy (when Episode 2 goes live)
+## Editing the copy (when a new episode goes live)
 
 Episode data is plain HTML — three lists (one per language) inside `<section class="episodes">`.
 
 - Episode 1 (live): `class="ep is-live"`, link to note.com (JA) / POSTYPE (KO) / Wattpad (EN).
 - Episode 2 (live): `class="ep is-live"`, link to note.com (JA) / POSTYPE (KO, post/24054662) / Wattpad (EN, part 1682057516).
+- Episode 3 (live, 2026-12-31): JA note.com n22591daf974a / KO POSTYPE post/24069093 / EN Wattpad part 1682330261.
+- Episode 4 (live, 2026-12-31): JA note.com nf96320d2e67c / KO POSTYPE post/24069129 / EN Wattpad part 1682337005.
 - When a new episode goes live: wrap the row in `is-live`, turn the status into a link to the published episode, and update the hero CTA note.
-- Episodes 3–6 are deliberately **non-spoiler**: season + number only. Episode 6 reads `最終話 — タイトルは公開日に発表` / `최종화 — 제목은 공개 당일 발표` / `Final episode — title announced on publication day`. Do not reveal the Episode 6 title or protagonist before publication day.
+- Episodes 5–6 are deliberately **non-spoiler**: season + number only. Episode 6 reads `最終話 — タイトルは公開日に発表` / `최종화 — 제목은 공개 당일 발표` / `Final episode — title announced on publication day`. Do not reveal the Episode 6 title or protagonist before publication day.
 - If the copy changes, the woff2 fonts only contain glyphs currently on the page. Re-run the subsetting step (see `verification/relay-hub-20261230/` notes) or add `Noto Serif JP` / `Noto Serif KR` to the font stack as fallback.
 
 ## Links carried on the page
@@ -36,6 +38,12 @@ Episode data is plain HTML — three lists (one per language) inside `<section c
 - Episode 2 — JA (note.com): https://note.com/levenspiel/n/n1dbee54859ff
 - Episode 2 — KO: https://www.postype.com/@not-good-at-dancing/post/24054662 (POSTYPE, live 2026-12-30)
 - Episode 2 — EN: https://www.wattpad.com/1682057516-hello-i-took-the-long-way-back-episode-2-jeonghun (Wattpad, live 2026-12-30)
+- Episode 3 — JA: https://note.com/levenspiel/n/n22591daf974a (2026-12-31)
+- Episode 3 — KO: https://www.postype.com/@not-good-at-dancing/post/24069093 (2026-12-31)
+- Episode 3 — EN: https://www.wattpad.com/1682330261-hello-i-took-the-long-way-back-episode-3-jiyeon (2026-12-31)
+- Episode 4 — JA: https://note.com/levenspiel/n/nf96320d2e67c (2026-12-31)
+- Episode 4 — KO: https://www.postype.com/@not-good-at-dancing/post/24069129 (2026-12-31)
+- Episode 4 — EN: https://www.wattpad.com/1682337005-hello-i-took-the-long-way-back-episode-4-misook (2026-12-31)
 - 《K-POP INC. 2027》: https://www.amazon.com/dp/B0FR4BPQ6M (Kindle)
 - K-POP INC. DAILY: https://kpop-inc-daily.vercel.app/
 - Levenspiel ESP bookshop: https://levenspiel-esp.vercel.app/
