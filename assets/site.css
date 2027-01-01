@@ -56,6 +56,8 @@
   --muted: #6f6659;
   --muted-2: #7a7166;
   --accent: #a63a2a;
+  --navy: #22304a;
+  --obi-bg: #fbf6ea;
   --rule: #b6ab99;
   --rule-soft: #d5cbbb;
 
@@ -158,10 +160,53 @@ a { color: inherit; }
 .hero {
   max-width: 860px;
   margin: 0 auto;
-  padding: 86px 24px 88px;
+  padding: 54px 24px 88px;
   text-align: center;
 }
-.motif { display: block; margin: 0 auto 24px; }
+
+/* ---- bunko cover with obi band ---- */
+.cover {
+  width: min(300px, 70vw);
+  margin: 0 auto 40px;
+  background: var(--obi-bg);
+  border: 1px solid var(--rule);
+}
+.cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.obi {
+  background: var(--obi-bg);
+  border-top: 2px solid var(--accent);
+  padding: 14px 18px 16px;
+}
+.obi-quote {
+  font-family: var(--f-ja-serif);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+html[data-lang="ko"] .obi-quote { font-family: var(--f-ko-serif); letter-spacing: 0.01em; }
+html[data-lang="en"] .obi-quote { font-family: var(--f-en-serif); font-size: 14.5px; letter-spacing: 0.005em; }
+.obi-sub {
+  margin-top: 3px;
+  font-family: var(--f-ja-sans);
+  font-size: 10.5px;
+  line-height: 1.8;
+  letter-spacing: 0.07em;
+  color: var(--ink-3);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+html[data-lang="ko"] .obi-sub { font-family: var(--f-ko-sans); letter-spacing: 0.03em; }
+html[data-lang="en"] .obi-sub { font-family: var(--f-en-sans); font-size: 10px; letter-spacing: 0.04em; }
 .kicker {
   font-family: var(--f-ja-sans);
   font-weight: 500;
@@ -492,6 +537,19 @@ html[data-lang="en"] .shelf-desc { font-family: var(--f-en-sans); font-size: 13p
   letter-spacing: 0.09em;
   color: var(--muted-2);
 }
+.foot-ai {
+  max-width: 540px;
+  margin: 18px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 10.5px;
+  line-height: 1.85;
+  letter-spacing: 0.05em;
+  color: var(--muted-2);
+  word-break: keep-all;
+}
+html[data-lang="ko"] .foot-ai { letter-spacing: 0.01em; }
+html[data-lang="en"] .foot-ai { letter-spacing: 0.02em; }
 .foot-title { font-family: var(--f-ja-serif); }
 html[data-lang="ko"] .foot-title { font-family: var(--f-ko-serif); }
 html[data-lang="en"] .foot-title { font-family: var(--f-en-serif); }
@@ -511,7 +569,12 @@ html[data-lang="en"] .foot-title { font-family: var(--f-en-serif); }
   .langs button { font-size: 11px; letter-spacing: 0.08em; }
   .langs .sep { margin: 0 6px; }
 
-  .hero { padding: 60px 20px 66px; }
+  .hero { padding: 36px 20px 66px; }
+  .cover { width: min(248px, 66vw); margin-bottom: 32px; }
+  .obi { padding: 11px 13px 13px; }
+  .obi-quote { font-size: 13.5px; }
+  html[data-lang="en"] .obi-quote { font-size: 13px; }
+  .obi-sub { font-size: 10px; letter-spacing: 0.04em; }
   .kicker { font-size: 11.5px; letter-spacing: 0.26em; margin-right: -0.26em; }
   .title { font-size: min(6.4vw, 30px); line-height: 1.6; letter-spacing: 0.03em; margin-right: -0.03em; }
   html[data-lang="ko"] .title { font-size: min(6.6vw, 30px); line-height: 1.5; }

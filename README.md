@@ -11,12 +11,20 @@ Dedicated static home for the six-part relay novel
 
 | Path | What |
 |---|---|
-| `index.html` | Single page. All three languages (JA default / KO / EN) live in the same document, switched client-side via `data-lang`. |
-| `assets/site.css` | Warm-paper literary stylesheet — `#f5f2eb` paper, `#1c1917` ink, `#a63a2a` vermilion accent, `#b6ab99` hairline, doorway + `◇` motif. No gradients, pills, glass or shadows. |
+| `index.html` | Single page. All three languages (JA default / KO / EN) live in the same document, switched client-side via `data-lang`. The hero opens with a bunko-style cover: the watercolor illustration plus a cream/terracotta/navy obi band whose one-line catch copy is real HTML text in all three languages. |
+| `assets/site.css` | Warm-paper literary stylesheet — `#f5f2eb` paper, `#1c1917` ink, `#a63a2a` vermilion accent, `#22304a` obi navy, `#fbf6ea` obi cream, `#b6ab99` hairline, `◇` motif. No gradients, pills, glass or shadows. |
+| `assets/cover-jp-style.webp` | 864×1152 watercolor/gouache illustration (modern Japanese bunko-cover mood, no people, no text) shown at the top of the hero inside a flat cover frame. Master PNG kept outside the repo at `relay-healing-novel/cover-jp-style-master-20270101.png`. |
 | `assets/lang.js` | `?lang=ja|ko|en` handling, instant switch, per-language `<title>` / meta description. Default is Japanese. |
 | `assets/fonts/*.woff2` | Self-hosted glyph subsets (Noto Serif JP / Noto Sans JP / Noto Serif KR / Noto Sans KR / Inter) covering every character used on the page — zero external requests, zero tofu. |
-| `assets/og.png` | 1200×630 OG card in the same style. |
+| `assets/og.png` | 1200×630 OG card: typographic title on the left, illustrated cover with obi on the right. |
 | `favicon.svg`, `robots.txt`, `sitemap.xml`, `404.html` | Static plumbing. |
+
+## Copy notes (2027-01-01)
+
+- Author's note (JA/KO/EN) is deliberately neutral about where the story came from — "a single scene on a street with no name" — with no reference to the author's former profession or video work.
+- Footer carries a small AI disclosure in all three languages: JA `原案と方向づけは作者、本文の執筆と韓国語からの翻訳は生成AI(Claude)によるものです。` / KO `원안과 방향 설정은 저자, 본문 집필은 생성형 AI(Claude)의 도움을 받았습니다.` / EN `Original concept and direction by the author; prose drafted and translated with generative AI (Claude).`
+- Korean status wording is `공개 중 ・ 읽기 ↗` (not `연재 중`) — all six episodes are complete.
+- The obi band copy under the illustration: JA `「うまく踊れなくても、大丈夫。」 — まだ借りてもいない302号室から始まる、六つの季節。` / KO `"잘 추지 못해도, 괜찮습니다." — 아직 계약도 안 한 302호에서 시작되는, 여섯 개의 계절.` / EN `"It's okay if you can't dance well." — Six quiet seasons starting in an unrented Room 302.`
 
 ## Editing the copy (when a new episode goes live)
 
