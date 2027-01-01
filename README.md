@@ -26,8 +26,10 @@ Episode data is plain HTML — three lists (one per language) inside `<section c
 - Episode 2 (live): `class="ep is-live"`, link to note.com (JA) / POSTYPE (KO, post/24054662) / Wattpad (EN, part 1682057516).
 - Episode 3 (live, 2026-12-31): JA note.com n22591daf974a / KO POSTYPE post/24069093 / EN Wattpad part 1682330261.
 - Episode 4 (live, 2026-12-31): JA note.com nf96320d2e67c / KO POSTYPE post/24069129 / EN Wattpad part 1682337005.
+- Episode 5 (live, 2027-01-01): JA note.com n50d90415efe7 / KO POSTYPE post/24082527 / EN Wattpad part 1682538769.
+- Episode 6 (live, 2027-01-01): JA note.com na6cca94bed97 / KO POSTYPE post/24082551 / EN Wattpad part 1682539580.
 - When a new episode goes live: wrap the row in `is-live`, turn the status into a link to the published episode, and update the hero CTA note.
-- Episodes 5–6 are deliberately **non-spoiler**: season + number only. Episode 6 reads `最終話 — タイトルは公開日に発表` / `최종화 — 제목은 공개 당일 발표` / `Final episode — title announced on publication day`. Do not reveal the Episode 6 title or protagonist before publication day.
+- All six episodes are live as of 2027-01-01 and the story is marked **Complete** on Wattpad; the page carries the completion line `全六話 完結` / `전 6화 완결` / `Complete — All Six Episodes Live`.
 - If the copy changes, the woff2 fonts only contain glyphs currently on the page. Re-run the subsetting step (see `verification/relay-hub-20261230/` notes) or add `Noto Serif JP` / `Noto Serif KR` to the font stack as fallback.
 
 ## Links carried on the page
@@ -44,6 +46,12 @@ Episode data is plain HTML — three lists (one per language) inside `<section c
 - Episode 4 — JA: https://note.com/levenspiel/n/nf96320d2e67c (2026-12-31)
 - Episode 4 — KO: https://www.postype.com/@not-good-at-dancing/post/24069129 (2026-12-31)
 - Episode 4 — EN: https://www.wattpad.com/1682337005-hello-i-took-the-long-way-back-episode-4-misook (2026-12-31)
+- Episode 5 — JA: https://note.com/levenspiel/n/n50d90415efe7 (2027-01-01)
+- Episode 5 — KO: https://www.postype.com/@not-good-at-dancing/post/24082527 (2027-01-01)
+- Episode 5 — EN: https://www.wattpad.com/1682538769-hello-i-took-the-long-way-back-episode-5-doyoon (2027-01-01)
+- Episode 6 — JA: https://note.com/levenspiel/n/na6cca94bed97 (2027-01-01)
+- Episode 6 — KO: https://www.postype.com/@not-good-at-dancing/post/24082551 (2027-01-01)
+- Episode 6 — EN: https://www.wattpad.com/1682539580-hello-i-took-the-long-way-back-episode-6-minjae%27s (2027-01-01)
 - 《K-POP INC. 2027》: https://www.amazon.com/dp/B0FR4BPQ6M (Kindle)
 - K-POP INC. DAILY: https://kpop-inc-daily.vercel.app/
 - Levenspiel ESP bookshop: https://levenspiel-esp.vercel.app/

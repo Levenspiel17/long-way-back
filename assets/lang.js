@@ -2,15 +2,15 @@
   var META = {
     ja: {
       title: "こんにちは、ずいぶん遠回りをしました — 連作小説・全六話 | Levenspiel ESP",
-      desc: "九年勤めた会社を辞めた三十三のミンジェが、駅から九つ目の角にある古い雑居ビルの三階——302号室にカメラを据える。そばを通り過ぎた人たちが、ひとりずつ自分の話を始める全六話の連作短編。第1話「ミンジェ」・第2話「チョンフン」・第3話「ジヨン」・第4話「ミスク」公開中。"
+      desc: "九年勤めた会社を辞めた三十三のミンジェが、駅から九つ目の角にある古い雑居ビルの三階——302号室にカメラを据える。そばを通り過ぎた人たちが、ひとりずつ自分の話を始める全六話の連作短編。第1話「ミンジェ」から第6話「ミンジェの母」まで、全六話 完結・公開中。"
     },
     ko: {
       title: "안녕하세요, 돌아오느라 오래 걸렸습니다 — 연작소설 · 전 6화 | Levenspiel ESP",
-      desc: "9년 다닌 회사를 그만둔 서른셋 민재가 낡은 상가 3층 302호에 카메라를 세운다. 그 곁을 스친 사람들이 차례로 자기 이야기를 꺼내는 6부작 릴레이 단편. 1화 「민재」・2화 「정훈」・3화 「지연」・4화 「미숙」 포스타입 연재 중."
+      desc: "9년 다닌 회사를 그만둔 서른셋 민재가 낡은 상가 3층 302호에 카메라를 세운다. 그 곁을 스친 사람들이 차례로 자기 이야기를 꺼내는 6부작 릴레이 단편. 전 6화 완결 — 1화 「민재」부터 6화 「민재의 어머니」까지 포스타입에 공개 중."
     },
     en: {
       title: "Hello, I Took the Long Way Back — A Six-Part Relay Novel | Levenspiel ESP",
-      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Episodes 1–4 are live in English on Wattpad."
+      desc: "Two weeks after leaving the company he served for nine years, Minjae, thirty-three, sets up a camera in Room 302 of an old commercial building. One by one, the people who pass close by tell their own stories. A relay novella in six parts. Complete — All Six Episodes Live in English on Wattpad."
     }
   };
 
